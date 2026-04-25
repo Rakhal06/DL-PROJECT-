@@ -1,0 +1,16 @@
+{
+  "frame": "alert_00217_20260402_034045_588.jpg",
+  "label": "alert",
+  "timestamp": "20260402_034045_588",
+  "height": 480,
+  "width": 640,
+  "landmarks_shape": [
+    478,
+    3
+  ],
+  "statistics": {
+    "left_ear": 0.27051955008991097,
+    "right_ear": 0.3853462557042558,
+    "avg_ear": 0.3279329028970834
+  }
+}

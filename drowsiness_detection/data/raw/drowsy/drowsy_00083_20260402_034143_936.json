@@ -1,0 +1,16 @@
+{
+  "frame": "drowsy_00083_20260402_034143_936.jpg",
+  "label": "drowsy",
+  "timestamp": "20260402_034143_936",
+  "height": 480,
+  "width": 640,
+  "landmarks_shape": [
+    478,
+    3
+  ],
+  "statistics": {
+    "left_ear": 0.11406525944676435,
+    "right_ear": 0.20292287374437382,
+    "avg_ear": 0.15849406659556908
+  }
+}
